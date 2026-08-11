@@ -5,7 +5,7 @@ assignment. Parents can book a trial class for their child, go through a
 mock payment step, and see the resulting booking status. Admins/teachers can
 view the confirmed roster per class.
 
-> ⏱️ **Time spent:** ~[FILL IN — e.g. "4 hours"]
+> ⏱️ **Time spent:** 4 Hours
 
 ---
 
